@@ -1,0 +1,19 @@
+{
+  "run_id": "2a3452313f3f4e01bb9d620d03d36c79",
+  "started_at": "2026-12-25T03:32:43.283485+00:00",
+  "finished_at": "2026-12-25T03:32:43.922506+00:00",
+  "results": [
+    {
+      "source": "index_sante",
+      "type": "scraper",
+      "status": "success",
+      "path": "data\\index_sante\\2026-12-25\\033243_7761bc3c.json",
+      "count": 106,
+      "metadata": {
+        "selector": "div[id=\"fiche-content\"] > h2"
+      }
+    }
+  ],
+  "success": 1,
+  "failed": 0
+}
